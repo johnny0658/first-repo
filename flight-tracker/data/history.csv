@@ -2015,3 +2015,27 @@ run_timestamp_utc,weekend_friday,weekend_sunday,leg,travel_date,status,airline,d
 2026-12-22T07:36:50Z,2027-03-05,2027-03-07,return,2027-03-07,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
 2026-12-22T07:36:50Z,2027-03-12,2027-03-14,outbound,2027-03-12,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
 2026-12-22T07:36:50Z,2027-03-12,2027-03-14,return,2027-03-14,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2026-12-25,2026-12-27,outbound,2026-12-25,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2026-12-25,2026-12-27,return,2026-12-27,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-01,2027-01-03,outbound,2027-01-01,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-01,2027-01-03,return,2027-01-03,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-08,2027-01-10,outbound,2027-01-08,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-08,2027-01-10,return,2027-01-10,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-15,2027-01-17,outbound,2027-01-15,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-15,2027-01-17,return,2027-01-17,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-22,2027-01-24,outbound,2027-01-22,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-22,2027-01-24,return,2027-01-24,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-29,2027-01-31,outbound,2027-01-29,no_qualifying_flights,,,,,SGD,,0 results
+2026-12-23T07:21:08Z,2027-01-29,2027-01-31,return,2027-01-31,fetch_failed,,,,,SGD,,blocked: Google returned a block/CAPTCHA page (unusual traffic)
+2026-12-23T07:21:08Z,2027-02-05,2027-02-07,outbound,2027-02-05,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-05,2027-02-07,return,2027-02-07,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-12,2027-02-14,outbound,2027-02-12,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-12,2027-02-14,return,2027-02-14,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-19,2027-02-21,outbound,2027-02-19,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-19,2027-02-21,return,2027-02-21,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-26,2027-02-28,outbound,2027-02-26,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-02-26,2027-02-28,return,2027-02-28,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-03-05,2027-03-07,outbound,2027-03-05,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-03-05,2027-03-07,return,2027-03-07,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-03-12,2027-03-14,outbound,2027-03-12,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
+2026-12-23T07:21:08Z,2027-03-12,2027-03-14,return,2027-03-14,fetch_failed,,,,,SGD,,not attempted (stopped after blocked on an earlier request)
