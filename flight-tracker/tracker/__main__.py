@@ -131,9 +131,14 @@ def main(argv: list[str]) -> int:
 
     attempted = [lr for r in results for lr in (r.outbound, r.ret) if lr.status != NOT_ON_SALE]
     failed = sum(lr.status == FAILED for lr in attempted)
-    log.info("Done: %d requests, %d/%d searched legs failed", requests_made, failed, len(attempted))
-    # Non-zero exit when every searched leg failed, so the workflow run shows red.
-    return 1 if attempted and failed == len(attempted) else 0
+    priced = sum(lr.status == OK for lr in attempted)
+    log.info("Done: %d requests, %d/%d searched legs priced, %d failed", requests_made, priced, len(attempted),
+             failed)
+    # Non-zero exit when nothing could be priced, so the workflow run shows red.
+    if attempted and not priced:
+        log.error("No fares were priced this run.")
+        return 1
+    return 0
 
 
 if __name__ == "__main__":

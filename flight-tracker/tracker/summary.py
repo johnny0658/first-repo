@@ -16,6 +16,7 @@ def money(cfg: Config, amount: float) -> str:
 FAILURE_LABELS = {
     "consent_page": "Google consent page",
     "blocked": "blocked by Google",
+    "empty_results": "empty results page, likely blocked by Google",
     "google_error": "Google returned an error",
     "unparseable": "unreadable response",
     "parse_error": "unreadable flight data",
