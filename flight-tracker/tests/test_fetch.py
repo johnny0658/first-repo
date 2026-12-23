@@ -8,7 +8,8 @@ import json
 
 import pytest
 
-from tracker.fetch import (BLOCKED, CONSENT, DEBUG_DIR_ENV, GOOGLE_ERROR, NETWORK, OK, PARSE_ERROR, UNPARSEABLE,
+from tracker.fetch import (BLOCKED, CONSENT, DEBUG_DIR_ENV, EMPTY, GOOGLE_ERROR, NETWORK, OK, PARSE_ERROR,
+                           STOP_RUN, UNPARSEABLE,
                            classify_html, fetch_once, fetch_with_retries, parse_flights)
 
 
@@ -204,3 +205,25 @@ def test_retry_recovers(cfg):
         return v
     out = fetch_with_retries("q", cfg, fetch_html=f, sleep=lambda s: None)
     assert out.kind == OK and out.attempts == 2 and out.flights[0].price == 120
+
+
+def test_empty_results_page_is_a_block_not_no_flights(cfg, tmp_path, monkeypatch):
+    # Seen live from mid-December 2026: Google served pages with zero results
+    # before switching to a CAPTCHA page.
+    monkeypatch.setenv(DEBUG_DIR_ENV, str(tmp_path))
+    empty, _ = page(None, None)
+    calls = []
+
+    def f(q):
+        calls.append(q)
+        return empty
+    out = fetch_with_retries("q", cfg, fetch_html=f, sleep=lambda s: None, debug_name="empty")
+    assert out.kind == EMPTY and EMPTY in STOP_RUN
+    assert len(calls) == 1  # not retried: polite, and it would fail the same way
+    assert (tmp_path / "empty.html").exists()
+
+
+def test_page_of_only_unpriced_flights_is_not_empty():
+    html, _ = page(None, [unpriced([19]), unpriced([21])])
+    out = fetch_once(None, lambda q: html)
+    assert out.kind == OK and out.flights == [] and out.unpriced == 2

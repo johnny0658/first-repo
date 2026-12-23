@@ -37,9 +37,12 @@ GOOGLE_ERROR = "google_error"
 UNPARSEABLE = "unparseable"  # no flight data in the page at all
 PARSE_ERROR = "parse_error"  # flight data present, but we couldn't read it
 NETWORK = "network_error"
+# A results page with no flights at all. On a route with daily nonstop
+# service this is Google quietly refusing to answer, not a real "no flights".
+EMPTY = "empty_results"
 
 # These mean Google is refusing us; retrying or continuing would be impolite.
-STOP_RUN = {CONSENT, BLOCKED}
+STOP_RUN = {CONSENT, BLOCKED, EMPTY}
 # PARSE_ERROR is deliberately absent: the same page would fail the same way.
 RETRYABLE = {GOOGLE_ERROR, UNPARSEABLE, NETWORK}
 
@@ -278,6 +281,8 @@ def _classify_and_parse(html: str) -> FetchOutcome:
     except Exception as exc:  # noqa: BLE001
         return FetchOutcome(PARSE_ERROR, detail=f"could not read flight data: {type(exc).__name__}: {exc}")
     log.info("parsed %d results (%s)", len(flights), stats.describe())
+    if not flights and not stats.unpriced and not stats.skipped:
+        return FetchOutcome(EMPTY, detail="Google returned a results page with no flights (likely blocked)")
     return FetchOutcome(OK, flights=flights, skipped=stats.skipped, unpriced=stats.unpriced)
 
 

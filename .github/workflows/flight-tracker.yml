@@ -90,8 +90,8 @@ jobs:
           done
           exit 1
 
-      - name: Fail if every fetch failed
+      - name: Fail if nothing was priced
         if: steps.track.outputs.code != '0'
         run: |
-          echo "::error::All fare lookups failed this run. See the 'Fetch fares' log and the summary page."
+          echo "::error::No fares were priced this run. See the 'Fetch fares' log and the summary page."
           exit 1

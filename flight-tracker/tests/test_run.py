@@ -225,3 +225,45 @@ def test_unpriced_flights_are_noted_without_a_warning(cfg):
     md = render(cfg, scan, RUN1, results, None, {}, n)
     row = next(line for line in md.splitlines() if line.startswith("|") and "Oct" in line)
     assert "⚠" not in row and "SGD 130 · Scoot · 19:00→20:25 |" in row
+
+
+def test_empty_results_page_stops_the_run_and_is_shown_as_a_block(cfg):
+    from tracker.fetch import EMPTY
+    scan = upcoming(cfg, 3)
+    fetch = fake_fetch({
+        ("2026-10-02", "SIN"): ok(sin_bkk(130, 19, 0)),
+        ("2026-10-04", "BKK"): FetchOutcome(EMPTY, detail="Google returned a results page with no flights (likely blocked)"),
+    })
+    results, n = run(cfg, scan, RUN1, fetch=fetch, sleep=no_sleep)
+    assert n == 2 and len(fetch.calls) == 2  # nothing requested after the empty page
+    assert results[0].ret.status == FAILED and results[0].ret.detail.startswith("empty_results:")
+    later = [lr for r in results[1:] for lr in (r.outbound, r.ret)]
+    assert all(lr.status == FAILED and "stopped after empty_results" in lr.detail for lr in later)
+    md = render(cfg, scan, RUN1, results, None, {}, n)
+    assert "❌ fetch failed: empty results page, likely blocked by Google" in md
+
+
+def _main_with(monkeypatch, tmp_path, results):
+    import tracker.__main__ as m
+    monkeypatch.setattr(m, "run", lambda cfg, scan, now: (results, len(results) * 2))
+    return m.main(["x", str(tmp_path / "config.toml"), "--scan", "upcoming"])
+
+
+def test_run_is_red_when_nothing_is_priced(cfg, tmp_path, monkeypatch):
+    from tracker.results import LegResult, WeekendResult
+    from tracker.weekends import Weekend
+    w = Weekend(date(2026, 10, 2))
+    nothing = [WeekendResult(w, LegResult("outbound", w.friday, NO_FLIGHTS, detail="0 results"),
+                             LegResult("return", w.sunday, FAILED, detail="blocked: captcha"))]
+    assert _main_with(monkeypatch, tmp_path, nothing) == 1
+
+
+def test_run_is_green_when_anything_is_priced(cfg, tmp_path, monkeypatch):
+    from tracker.filters import Quote
+    from tracker.results import LegResult, WeekendResult
+    from tracker.weekends import Weekend
+    w = Weekend(date(2026, 10, 2))
+    q = Quote("Scoot", datetime(2026, 10, 2, 19, 0), datetime(2026, 10, 2, 20, 25), 130)
+    some = [WeekendResult(w, LegResult("outbound", w.friday, OK, quote=q),
+                          LegResult("return", w.sunday, FAILED, detail="blocked: captcha"))]
+    assert _main_with(monkeypatch, tmp_path, some) == 0

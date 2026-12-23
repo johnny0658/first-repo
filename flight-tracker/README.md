@@ -50,7 +50,7 @@ Each leg in the summary shows one of three states:
 | `SGD 128 · Scoot · 19:05→20:30` | Cheapest qualifying flight found **in this run** |
 | `— no qualifying flights (…)` | Google answered, but nothing met the rules. The reason is given, e.g. "3 departs before 18:00" |
 | `⏳ not on sale yet` | More than `max_days_ahead` days away, so not searched. It gets searched automatically once it's in range |
-| `❌ fetch failed: …` | No usable answer: network error, consent page, block page or unreadable response |
+| `❌ fetch failed: …` | No usable answer: network error, consent page, block page, empty results page or unreadable response |
 | `… ⚠ 2 unreadable` | Priced, but Google also sent results that couldn't be read and were skipped. One of those could have been cheaper |
 
 Flights that Google lists without a fare yet (common far ahead) can't be the
@@ -114,13 +114,18 @@ logs a warning but doesn't fail the run.
 - **Booking window.** 330 days is an estimate. Airlines open sales between
   roughly 330 and 355 days ahead. Legs just past the cut-off may already be
   on sale but won't be searched until they fall inside it.
-- **Unofficial scraping.** Google can change its page at any time, or show a
-  consent or CAPTCHA page to GitHub's servers. When that happens the affected
-  legs show `❌ fetch failed`. After a consent or block page, the run stops
-  making requests. If every leg fails, the workflow run is marked failed so
-  GitHub emails you. A string of failures probably means fast-flights needs
-  updating. Bump the pin in `requirements.txt` deliberately, and re-read
-  `fast_flights/parser.py` when you do.
+- **Unofficial scraping.** Google can change its page at any time, or refuse
+  requests from GitHub's servers. Refusals have shown up three ways: a consent
+  page, a CAPTCHA ("unusual traffic") page, and, from mid-December 2026, a
+  normal-looking results page with no flights on it. On a route with daily
+  nonstop service an empty page can't be a real answer, so it's treated as a
+  block. In all three cases the affected leg shows `❌ fetch failed` and the
+  run stops making requests. If a run prices nothing at all, the workflow run
+  is marked failed so GitHub emails you. Changing this route to one with days
+  that genuinely have no flights would need that empty-page rule revisited
+  (`EMPTY` in `tracker/fetch.py`). A string of failures can also mean
+  fast-flights needs updating. Bump the pin in `requirements.txt`
+  deliberately, and re-read `fast_flights/parser.py` when you do.
 - **No round-trip pricing.** Full-service carriers sometimes price a round trip
   below two one-ways, but this tracker can't check that reliably.
   fast-flights reads only the first results page of a round-trip search,
