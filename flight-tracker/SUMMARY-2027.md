@@ -1,6 +1,6 @@
 # SIN → BKK weekend fares: 2027
 
-**Last run:** Wed 23 Dec 2026 17:07 Singapore time (09:07 UTC) · 21 requests · 73 of 92 searched legs failed · 14 legs not on sale yet
+**Last run:** Wed 30 Dec 2026 17:54 Singapore time (09:54 UTC) · 59 requests · 44 of 94 searched legs failed · 12 legs not on sale yet
 
 Outbound: Friday SIN→BKK, departing 18:00 or later (SIN local). Return: Sunday BKK→SIN, departing 20:00 or later (BKK local). 1 adult, economy, nonstop. Prices are the cheapest one-way fare per leg, summed (pricing type: 2 × one-way).
 
@@ -17,23 +17,23 @@ Every price below comes from this run. If a leg failed or had no qualifying flig
 |  | Fri 12 Feb – Sun 14 Feb | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
 |  | Fri 19 Feb – Sun 21 Feb | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
 |  | Fri 26 Feb – Sun 28 Feb | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
-|  | Fri 05 Mar – Sun 07 Mar | — no qualifying flights (0 results) | ❌ fetch failed: blocked by Google (Google returned a block/CAPTCHA page (unusual traffic)) | — | — |
-|  | Fri 12 Mar – Sun 14 Mar | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 19 Mar – Sun 21 Mar | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 26 Mar – Sun 28 Mar | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 02 Apr – Sun 04 Apr | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 09 Apr – Sun 11 Apr | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 16 Apr – Sun 18 Apr | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 23 Apr – Sun 25 Apr | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 30 Apr – Sun 02 May | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 07 May – Sun 09 May | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 14 May – Sun 16 May | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 21 May – Sun 23 May | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 28 May – Sun 30 May | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 04 Jun – Sun 06 Jun | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 11 Jun – Sun 13 Jun | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 18 Jun – Sun 20 Jun | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 25 Jun – Sun 27 Jun | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
+|  | Fri 05 Mar – Sun 07 Mar | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 12 Mar – Sun 14 Mar | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 19 Mar – Sun 21 Mar | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 26 Mar – Sun 28 Mar | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 02 Apr – Sun 04 Apr | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 09 Apr – Sun 11 Apr | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 16 Apr – Sun 18 Apr | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 23 Apr – Sun 25 Apr | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 30 Apr – Sun 02 May | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 07 May – Sun 09 May | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 14 May – Sun 16 May | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 21 May – Sun 23 May | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 28 May – Sun 30 May | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 04 Jun – Sun 06 Jun | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 11 Jun – Sun 13 Jun | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 18 Jun – Sun 20 Jun | — no qualifying flights (0 results) | — no qualifying flights (0 results) | — | — |
+|  | Fri 25 Jun – Sun 27 Jun | ❌ fetch failed: blocked by Google (Google returned a block/CAPTCHA page (unusual traffic)) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 02 Jul – Sun 04 Jul | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 09 Jul – Sun 11 Jul | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 16 Jul – Sun 18 Jul | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
@@ -54,7 +54,7 @@ Every price below comes from this run. If a leg failed or had no qualifying flig
 |  | Fri 29 Oct – Sun 31 Oct | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 05 Nov – Sun 07 Nov | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 12 Nov – Sun 14 Nov | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
-|  | Fri 19 Nov – Sun 21 Nov | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
+|  | Fri 19 Nov – Sun 21 Nov | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | ❌ fetch failed: not attempted (stopped after blocked on an earlier request) | — | — |
 |  | Fri 26 Nov – Sun 28 Nov | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
 |  | Fri 03 Dec – Sun 05 Dec | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
 |  | Fri 10 Dec – Sun 12 Dec | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
@@ -62,6 +62,6 @@ Every price below comes from this run. If a leg failed or had no qualifying flig
 |  | Fri 24 Dec – Sun 26 Dec | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
 |  | Fri 31 Dec – Sun 02 Jan | ⏳ not on sale yet | ⏳ not on sale yet | — | — |
 
-★ = cheapest weekend with both legs priced. Times are local at each airport; +1 = arrives next day. ⚠ = Google sent results that couldn't be read and were skipped; one of them could have been cheaper. ⏳ = more than 330 days ahead, so not searched yet; it will be once it is within range. Past weekends are dropped. Previous run: 2026-12-16T13:44:47Z.
+★ = cheapest weekend with both legs priced. Times are local at each airport; +1 = arrives next day. ⚠ = Google sent results that couldn't be read and were skipped; one of them could have been cheaper. ⏳ = more than 330 days ahead, so not searched yet; it will be once it is within range. Past weekends are dropped. Previous run: 2026-12-23T09:07:23Z.
 
 Book on the airline's own site and check the price there; Google's fare can differ.
